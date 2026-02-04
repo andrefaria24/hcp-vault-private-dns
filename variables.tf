@@ -8,13 +8,35 @@ variable "HCP_CLIENT_SECRET" {
   sensitive = true
 }
 
-variable "AWS_REGION" {
+variable "HCP_CLOUD_PROVIDER" {
+  type = string
+}
+
+variable "HCP_HVN_CIDR" {
+  type = string
+}
+
+variable "HCP_HVN_REGION" {
   type    = string
   default = "us-west-2"
 }
 
 variable "HCP_HVN_ID" {
   type = string
+}
+
+variable "TFE_ORG_NAME" {
+  type = string
+}
+
+variable "TFE_TOKEN" {
+  type      = string
+  sensitive = true
+}
+
+variable "AWS_REGION" {
+  type    = string
+  default = "us-west-2"
 }
 
 variable "tags" {
@@ -27,9 +49,4 @@ variable "tags" {
 }
 variable "INTERNAL_DOMAIN" {
   type = string
-}
-
-variable "DOMAIN_PASSWORD" {
-  type      = string
-  sensitive = true
 }

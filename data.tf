@@ -1,15 +1,3 @@
-# vault-dedicated workspace remote state
-data "terraform_remote_state" "vault-dedicated" {
-  backend = "remote"
-
-  config = {
-    organization = "acfaria-hashicorp"
-    workspaces = {
-      name = "vault-dedicated"
-    }
-  }
-}
-
 # aws-demo-network workspace remote state
 data "terraform_remote_state" "aws-demo-network" {
   backend = "remote"
@@ -18,6 +6,18 @@ data "terraform_remote_state" "aws-demo-network" {
     organization = "acfaria-hashicorp"
     workspaces = {
       name = "aws-demo-network"
+    }
+  }
+}
+
+# lab-domain-controller workspace remote state
+data "terraform_remote_state" "lab-domain-controller" {
+  backend = "remote"
+
+  config = {
+    organization = "acfaria-hashicorp"
+    workspaces = {
+      name = "lab-domain-controller"
     }
   }
 }

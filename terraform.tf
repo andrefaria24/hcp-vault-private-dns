@@ -12,12 +12,12 @@ terraform {
   required_providers {
     hcp = {
       source  = "hashicorp/hcp"
-      version = "0.111.0"
+      version = " ~> 0.111.0"
     }
 
     aws = {
       source  = "hashicorp/aws"
-      version = "6.26.0"
+      version = " ~> 6"
     }
   }
 }
